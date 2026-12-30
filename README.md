@@ -1,5 +1,12 @@
-倦知 WearyWise
-工位有倦知，劳逸有度。
-WearyWise at your desk — work and rest in balance.
+
+# 宠物看护机器人
+
+利用qwenvl 2b等小参数量的语言模型，学习宠物医学资料等数据(比如Catellect-VL-2B等)
+摄像头，双向语音模块，充电模块，rk3576等芯片(NPU加速)
+外观可参考ebot宠物摄像头
+
+
+希望从需求调研、产品定义、产品研发(外壳、电路、算法、传感器、数据闭环)、供应链、销售、售后(同时收集信息再反馈到需求调研这样闭环转起来)
+以上尽量ai nativate 能AI就AI
 
 
